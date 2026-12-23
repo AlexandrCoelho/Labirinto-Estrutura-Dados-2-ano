@@ -1,0 +1,63 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'pmd'
+    id 'jacoco'
+}
+
+group = 'com.grupo46'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.googlecode.json-simple:json-simple:1.1.1'
+
+    implementation project(':livrarias')
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.2'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.2'
+
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}
+
+test {
+    useJUnitPlatform()
+    finalizedBy jacocoTestReport
+}
+
+jacoco {
+    toolVersion = "0.8.13"
+    reportsDirectory = layout.buildDirectory.dir('reports/jacoco')
+}
+
+jacocoTestReport {
+    reports {
+        xml.required = true
+        csv.required = false
+        xml.outputLocation = layout.buildDirectory.file('reports/jacoco/jacoco-report.xml')
+        html.outputLocation = layout.buildDirectory.dir('reports/jacoco/html')
+    }
+}
+
+application {
+    mainClass = 'Main'
+}
+
+pmd {
+    consoleOutput = true
+    ignoreFailures = true
+    toolVersion = "7.0.0"
+    ruleSetFiles = files("pmd_ruleset.xml")
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+run {
+    standardInput = System.in
+}

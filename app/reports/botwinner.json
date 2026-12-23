@@ -1,0 +1,157 @@
+{
+  "path": [
+    {
+      "name": "Entrada da ESTG",
+      "id": "START",
+      "type": "Entrance Room"
+    },
+    {
+      "name": "Praça do Quadrado",
+      "id": "HUB",
+      "type": "Normal Room"
+    },
+    {
+      "name": "Alavanca da Cantina",
+      "id": "L1",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Patio",
+      "id": "L2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca da Cantina",
+      "id": "L1",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Patio",
+      "id": "L2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca da Cantina",
+      "id": "L1",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Patio",
+      "id": "L2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca da Cantina",
+      "id": "L1",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Patio",
+      "id": "L2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca da Cantina",
+      "id": "L1",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Patio",
+      "id": "L2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca da Cantina",
+      "id": "L1",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Patio",
+      "id": "L2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca da Cantina",
+      "id": "L1",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Patio",
+      "id": "L2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca do Portao",
+      "id": "L3",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Café",
+      "id": "L4",
+      "type": "Lever Room"
+    }
+  ],
+  "winner": "tiago",
+  "enigmas": [
+    {
+      "success": false,
+      "id": "E3"
+    },
+    {
+      "success": false,
+      "id": "E2"
+    },
+    {
+      "success": false,
+      "id": "E5"
+    },
+    {
+      "success": false,
+      "id": "E1"
+    },
+    {
+      "success": false,
+      "id": "E2"
+    },
+    {
+      "success": false,
+      "id": "E1"
+    }
+  ],
+  "lever": [
+    {
+      "room": "L1"
+    }
+  ],
+  "total_actions": 25,
+  "events": [
+    {
+      "event": "You got an EXTRA TURNIGNORED",
+      "room": "L2"
+    },
+    {
+      "event": "You got an EXTRA TURNIGNORED",
+      "room": "L2"
+    },
+    {
+      "event": "You got an EXTRA TURNIGNORED",
+      "room": "L2"
+    },
+    {
+      "event": "You got an EXTRA TURN",
+      "room": "L2"
+    },
+    {
+      "event": "You got an EXTRA TURNIGNORED",
+      "room": "L2"
+    },
+    {
+      "event": "You got an EXTRA TURNIGNORED",
+      "room": "L2"
+    },
+    {
+      "event": "You got an EXTRA TURN",
+      "room": "L2"
+    }
+  ]
+}

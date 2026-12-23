@@ -1,0 +1,316 @@
+{
+  "rooms": [
+    {
+      "name": "Entrada da ESTG",
+      "id": "START",
+      "type": "Entrance Room"
+    },
+    {
+      "name": "Praça do Quadrado",
+      "id": "HUB",
+      "type": "Normal Room"
+    },
+    {
+      "name": "Alavanca da Cantina",
+      "id": "L1",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Patio",
+      "id": "L2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca do Portao",
+      "id": "L3",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca do Café",
+      "id": "L4",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca 3",
+      "id": "L5",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Alavanca 3003",
+      "id": "L6",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Alavanca 1001",
+      "id": "L7",
+      "type": "Lever Room"
+    },
+    {
+      "name": "Enigma da Sombra",
+      "id": "E1",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Enigma",
+      "id": "E2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Enigma",
+      "id": "E3",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Enigma de ESII",
+      "id": "E4",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Enigma de ED",
+      "id": "E5",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Enigma de MCII",
+      "id": "E6",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Corredor 1",
+      "id": "M1",
+      "type": "Normal Room"
+    },
+    {
+      "name": "Corredor 2",
+      "id": "M2",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Galeria Perdida",
+      "id": "M3",
+      "type": "Normal Room"
+    },
+    {
+      "name": "Escadaria Auditorio",
+      "id": "M4",
+      "type": "Enigma Room"
+    },
+    {
+      "name": "Camara da P6",
+      "id": "M5",
+      "type": "Normal Room"
+    },
+    {
+      "name": "Estacionamento",
+      "id": "M6",
+      "type": "Normal Room"
+    },
+    {
+      "name": "Passagem Oculta",
+      "id": "M7",
+      "type": "Normal Room"
+    },
+    {
+      "name": "Biblioteca",
+      "id": "S1",
+      "type": "Normal Room"
+    },
+    {
+      "name": "O Tesouro",
+      "id": "T1",
+      "type": "Treasure Room"
+    },
+    {
+      "name": "entradaszz",
+      "id": "M8",
+      "type": "Entrance Room"
+    }
+  ],
+  "hallway": [
+    {
+      "from": "START",
+      "to": "HUB",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "HUB",
+      "to": "L1",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "L1",
+      "to": "L2",
+      "event": {
+        "type": "You got an EXTRA TURN"
+      }
+    },
+    {
+      "from": "L2",
+      "to": "L3",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "HUB",
+      "to": "E1",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "E1",
+      "to": "E2",
+      "event": {
+        "type": "You LOST your TURN"
+      }
+    },
+    {
+      "from": "E2",
+      "to": "E3",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "HUB",
+      "to": "M1",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "M1",
+      "to": "M2",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "M2",
+      "to": "M3",
+      "event": {
+        "type": "Stepping BACK",
+        "steps": 1
+      }
+    },
+    {
+      "from": "M3",
+      "to": "M4",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "M4",
+      "to": "M5",
+      "event": {
+        "type": "This path is BLOCKED!",
+        "turns": 1
+      }
+    },
+    {
+      "from": "M5",
+      "to": "M6",
+      "event": {
+        "type": "Swapping"
+      }
+    },
+    {
+      "from": "M6",
+      "to": "M7",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "L3",
+      "to": "L4",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "L4",
+      "to": "L5",
+      "event": {
+        "type": "You LOST your TURN"
+      }
+    },
+    {
+      "from": "E3",
+      "to": "E4",
+      "event": {
+        "type": "You got an EXTRA TURN"
+      }
+    },
+    {
+      "from": "E4",
+      "to": "E5",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "E5",
+      "to": "E6",
+      "event": {
+        "type": "Stepping BACK",
+        "steps": 1
+      }
+    },
+    {
+      "from": "L5",
+      "to": "T1",
+      "event": {
+        "type": "You got an EXTRA TURN"
+      }
+    },
+    {
+      "from": "M7",
+      "to": "S1",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "S1",
+      "to": "T1",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "L2",
+      "to": "L6",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "L6",
+      "to": "L7",
+      "event": {
+        "type": "Swapping"
+      }
+    },
+    {
+      "from": "L7",
+      "to": "S1",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "M8",
+      "to": "E3",
+      "event": {
+        "type": "No event"
+      }
+    }
+  ]
+}

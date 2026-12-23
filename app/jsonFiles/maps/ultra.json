@@ -1,0 +1,301 @@
+{
+  "rooms": [
+    {
+      "id": "START",
+      "name": "Entrada da ESTG",
+      "type": "ENTRANCE"
+    },
+    {
+      "id": "HUB",
+      "name": "Praça do Quadrado",
+      "type": "NORMAL"
+    },
+    {
+      "id": "L1",
+      "name": "Alavanca da Cantina",
+      "type": "LEVER"
+    },
+    {
+      "id": "L2",
+      "name": "Alavanca do Patio",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "L3",
+      "name": "Alavanca do Portao",
+      "type": "LEVER"
+    },
+    {
+      "id": "L4",
+      "name": "Alavanca do Café",
+      "type": "LEVER"
+    },
+    {
+      "id": "L5",
+      "name": "Alavanca 3",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "L6",
+      "name": "Alavanca 3003",
+      "type": "LEVER"
+    },
+    {
+      "id": "L7",
+      "name": "Alavanca 1001",
+      "type": "LEVER"
+    },
+    {
+      "id": "E1",
+      "name": "Enigma da Sombra",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "E2",
+      "name": "Enigma",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "E3",
+      "name": "Enigma",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "E4",
+      "name": "Enigma de ESII",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "E5",
+      "name": "Enigma de ED",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "E6",
+      "name": "Enigma de MCII",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "M1",
+      "name": "Corredor 1",
+      "type": "NORMAL"
+    },
+    {
+      "id": "M2",
+      "name": "Corredor 2",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "M3",
+      "name": "Galeria Perdida",
+      "type": "NORMAL"
+    },
+    {
+      "id": "M4",
+      "name": "Escadaria Auditorio",
+      "type": "ENIGMA"
+    },
+    {
+      "id": "M5",
+      "name": "Camara da P6",
+      "type": "NORMAL"
+    },
+    {
+      "id": "M6",
+      "name": "Estacionamento",
+      "type": "NORMAL"
+    },
+    {
+      "id": "M7",
+      "name": "Passagem Oculta",
+      "type": "NORMAL"
+    },
+    {
+      "id": "S1",
+      "name": "Biblioteca",
+      "type": "NORMAL"
+    },
+    {
+      "id": "T1",
+      "name": "O Tesouro",
+      "type": "TREASURE"
+    }
+  ],
+  "hallway": [
+    {
+      "from": "START",
+      "to": "HUB",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "HUB",
+      "to": "L1",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "L1",
+      "to": "L2",
+      "evento": {
+        "type": "EXTRA_TURN"
+      }
+    },
+    {
+      "from": "L2",
+      "to": "L3",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "HUB",
+      "to": "E1",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "E1",
+      "to": "E2",
+      "evento": {
+        "type": "LOSE_TURN"
+      }
+    },
+    {
+      "from": "E2",
+      "to": "E3",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "HUB",
+      "to": "M1",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "M1",
+      "to": "M2",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "M2",
+      "to": "M3",
+      "evento": {
+        "type": "STEP_BACK"
+      }
+    },
+    {
+      "from": "M3",
+      "to": "M4",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "M4",
+      "to": "M5",
+      "evento": {
+        "type": "BLOCK_PATH"
+      }
+    },
+    {
+      "from": "M5",
+      "to": "M6",
+      "evento": {
+        "type": "SWAP"
+      }
+    },
+    {
+      "from": "M6",
+      "to": "M7",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "L3",
+      "to": "L4",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "L4",
+      "to": "L5",
+      "evento": {
+        "type": "LOSE_TURN"
+      }
+    },
+    {
+      "from": "E3",
+      "to": "E4",
+      "evento": {
+        "type": "EXTRA_TURN"
+      }
+    },
+    {
+      "from": "E4",
+      "to": "E5",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "E5",
+      "to": "E6",
+      "evento": {
+        "type": "STEP_BACK"
+      }
+    },
+    {
+      "from": "L5",
+      "to": "T1",
+      "evento": {
+        "type": "EXTRA_TURN"
+      }
+    },
+    {
+      "from": "M7",
+      "to": "S1",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "S1",
+      "to": "T1",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "L2",
+      "to": "L6",
+      "evento": {
+        "type": "NONE"
+      }
+    },
+    {
+      "from": "L6",
+      "to": "L7",
+      "evento": {
+        "type": "SWAP"
+      }
+    },
+    {
+      "from": "L7",
+      "to": "S1",
+      "evento": {
+        "type": "NONE"
+      }
+    }
+  ]
+}

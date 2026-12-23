@@ -1,0 +1,35 @@
+{
+  "rooms": [
+    {
+      "type": "Entrance Room",
+      "name": "ola",
+      "id": "1"
+    },
+    {
+      "type": "Normal Room",
+      "name": "normal",
+      "id": "2"
+    },
+    {
+      "type": "Treasure Room",
+      "name": "tesouro",
+      "id": "3"
+    }
+  ],
+  "hallway": [
+    {
+      "from": "1",
+      "to": "2",
+      "event": {
+        "type": "No event"
+      }
+    },
+    {
+      "from": "2",
+      "to": "3",
+      "event": {
+        "type": "No event"
+      }
+    }
+  ]
+}

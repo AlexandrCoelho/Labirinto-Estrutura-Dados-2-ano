@@ -1,0 +1,54 @@
+{
+  "enigmas": [
+    {
+      "id": "E1",
+      "question": "Qual estrutura de dados segue a regra LIFO?",
+      "answer": "Pilha",
+      "options": [
+        "Fila",
+        "Pilha",
+        "Arvore Binária"
+      ]
+    },
+    {
+      "id": "E2",
+      "question": "Quantas chamadas recursivas sao feitas ao calcular Fibonacci[5] ?",
+      "answer": "15",
+      "options": [
+        "5",
+        "10",
+        "15"
+      ]
+    },
+    {
+      "id": "E3",
+      "question": "Qual algoritmo de ordenação tem complexidade O(n log n) no caso medio?",
+      "answer": "Merge Sort",
+      "options": [
+        "Bubble Sort",
+        "Merge Sort",
+        "Selection Sort"
+      ]
+    },
+    {
+      "id": "E4",
+      "question": "Qual e a complexidade temporal de acesso a um elemento num HashMap bem distribuido?",
+      "answer": "O(1)",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)"
+      ]
+    },
+    {
+      "id": "E5",
+      "question": "Em binario, quanto é 1101 + 0011?",
+      "answer": "10000",
+      "options": [
+        "1111",
+        "10000",
+        "11111"
+      ]
+    }
+  ]
+}
