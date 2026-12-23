@@ -27,7 +27,7 @@ A particularidade do projeto é que **todas as estruturas de dados foram impleme
 | Heaps | `MinHeap`, `ArrayPriorityQueue` |
 | Grafos | `NetworkImpl` (grafo pesado, com caminho mais curto) |
 
-Cada estrutura tem a sua interface ADT (`ListADT`, `StackADT`, `QueueADT`, `GraphADT`, …) e exceções próprias.
+Cada estrutura tem a sua interface ADT (`ListADT`, `StackADT`, `QueueADT`, `GraphADT`, …) e exceções próprias. O grafo e a lista ligada têm testes unitários em JUnit 5 (14 testes, em `livrarias/src/test`).
 
 ## Arquitetura (`app/`)
 
